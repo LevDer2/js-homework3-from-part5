@@ -1,0 +1,36 @@
+[
+  {
+    "id": 1001,
+    "username": "Jacques Gluke",
+    "tag": "jgluke",
+    "location": "Ocho Rios, Jamaica",
+    "avatar": "https://cdn-icons-png.flaticon.com/512/2922/2922506.png",
+    "stats": {
+      "followers": 5603,
+      "views": 4827,
+      "likes": 1308
+    }
+  },
+  {
+    "id": 1002,
+    "tag": "msterling",
+    "stats": {
+      "followers": 5874,
+      "views": 5102,
+      "likes": 1421
+    }
+  },
+  {
+    "id": 1003,
+    "username": "Noah Bennett",
+    "tag": "nbennett",
+    "location": "Kingston, Jamaica",
+    "avatar": "https://cdn-icons-png.flaticon.com/512/2922/2922506.png",
+    "stats": {
+      "followers": 5319,
+      "views": 4690,
+      "likes": 1287
+    }
+  }
+  ]
+  
